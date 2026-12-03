@@ -12,7 +12,8 @@ Verified on Windows 11 on 2026-12-03, using the synthetic sample in `examples/sa
 | Skill invocation `mj-enterprise-dna-ai:mj-dna` (headless `claude -p --plugin-dir`) | Claude Code 2.1.335 | Pass. The first run named relationship endpoints `from` and `to`; the `mj-dna` data contract was added to fix this. On re-test: 15 of 15 quotes verbatim, 43 elements, 48 relationships, all references resolve, all items `review: pending`, UTF-8 without BOM. |
 | `codex plugin marketplace add <local path>` + `codex plugin add mj-enterprise-dna-ai@mj-enterprise-dna-ai` | Codex CLI 0.173.0, isolated `CODEX_HOME` | Pass. Plugin cached at version 0.2.0. |
 | Skill invocation `$mj-ingest` + `$mj-discover` (`codex exec`, repo-scoped `.agents/skills`) | Codex CLI 0.173.0 | Pass. 12 of 12 quotes verbatim, 31 elements, 22 relationships, all references resolve, all items `review: pending`. The first run wrote JSON with a UTF-8 BOM; the no-BOM rule was added, and a targeted re-test of `$mj-ingest` produced BOM-free JSON that parses strictly, with 12 of 12 quotes verbatim. |
-| Marketplace install from the GitHub `owner/repo` form | Both | Not verified until the repository is public. |
+| `claude plugin marketplace add MJ-Tech-Nexus/mj-enterprise-dna-ai` + `claude plugin install mj-enterprise-dna-ai@mj-enterprise-dna-ai` | Claude Code 2.1.335, isolated config | Pass. Installed from the public GitHub repository, 0.2.0, 14 skills. |
+| `codex plugin marketplace add MJ-Tech-Nexus/mj-enterprise-dna-ai` + `codex plugin add mj-enterprise-dna-ai@mj-enterprise-dna-ai` | Codex CLI 0.173.0, isolated `CODEX_HOME` | Pass. Installed from the public GitHub repository, 0.2.0, 14 skills. |
 
 ## Diagram formats
 
