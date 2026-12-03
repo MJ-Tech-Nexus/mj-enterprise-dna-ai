@@ -1,0 +1,53 @@
+﻿# This public repository contains skills and documentation only.
+# Block code, binaries and build artefacts from being committed.
+src/
+tests/
+scripts/
+core/
+private/
+internal/
+pyproject.toml
+setup.py
+setup.cfg
+requirements*.txt
+*.py
+*.pyc
+*.exe
+*.dll
+*.so
+*.dylib
+*.whl
+*.bundle
+*.zip
+
+# Environment
+.venv/
+venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.bak
+
+# Enterprise data and generated workspaces (never commit)
+dna-workspace/
+workspaces/
+exports/
+dna-demo/
+logs/
+
+# Local agent settings
+.claude/settings.local.json
+
+# Operating system
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+{
+  "name": "mj-enterprise-dna-ai",
+  "version": "0.2.0",
+  "description": "Evidence-first enterprise architecture, business analysis, requirements engineering, process discovery and transformation intelligence skills. Every output traces to verbatim source evidence; no external engine required.",
+  "author": {
+    "name": "MJ-Tech-Nexus",
+    "url": "https://github.com/MJ-Tech-Nexus"
+  },
+  "homepage": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+  "repository": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+  "license": "MIT",
+  "keywords": [
+    "enterprise-architecture",
+    "business-analysis",
+    "requirements-engineering",
+    "process-discovery",
+    "traceability"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MJ Enterprise DNA AI",
+    "shortDescription": "Evidence-first enterprise architecture and business analysis skills",
+    "longDescription": "Fourteen skills that build a verbatim evidence register from authorized documents and derive capability maps, application portfolios, integration catalogues, process models, requirements, user stories, traceability matrices, diagrams (Mermaid, PlantUML, draw.io, BPMN, ArchiMate, C4) and transformation assessments. Model-generated content is labelled for human review.",
+    "developerName": "MJ-Tech-Nexus",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+    "defaultPrompt": [
+      "Run mj-dna on ./inputs and write the workspace to ./dna-workspace",
+      "Use mj-requirements to extract requirements with evidence from ./inputs"
+    ]
+  }
+}

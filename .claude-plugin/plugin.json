@@ -1,0 +1,25 @@
+{
+  "name": "mj-enterprise-dna-ai",
+  "version": "0.2.0",
+  "description": "Evidence-first enterprise architecture, business analysis, requirements engineering, process discovery and transformation intelligence skills. Every output traces to verbatim source evidence; no external engine required.",
+  "author": {
+    "name": "MJ-Tech-Nexus",
+    "url": "https://github.com/MJ-Tech-Nexus"
+  },
+  "homepage": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+  "repository": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+  "license": "MIT",
+  "keywords": [
+    "enterprise-architecture",
+    "business-analysis",
+    "requirements-engineering",
+    "process-discovery",
+    "traceability",
+    "archimate",
+    "bpmn",
+    "c4",
+    "drawio",
+    "mermaid",
+    "plantuml"
+  ]
+}

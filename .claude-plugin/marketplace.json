@@ -1,0 +1,30 @@
+{
+  "name": "mj-enterprise-dna-ai",
+  "owner": {
+    "name": "MJ-Tech-Nexus",
+    "url": "https://github.com/MJ-Tech-Nexus"
+  },
+  "description": "MJ Enterprise DNA AI: evidence-first skills for enterprise architecture, business analysis and transformation planning.",
+  "plugins": [
+    {
+      "name": "mj-enterprise-dna-ai",
+      "source": "./",
+      "description": "14 evidence-first skills for enterprise architecture, business analysis, requirements engineering, process discovery, evidence intelligence and transformation intelligence.",
+      "version": "0.2.0",
+      "author": {
+        "name": "MJ-Tech-Nexus"
+      },
+      "homepage": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+      "repository": "https://github.com/MJ-Tech-Nexus/mj-enterprise-dna-ai",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "enterprise-architecture",
+        "business-analysis",
+        "requirements",
+        "process-discovery",
+        "traceability"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mj-enterprise-dna-ai",
+  "interface": {
+    "displayName": "MJ Enterprise DNA AI"
+  },
+  "plugins": [
+    {
+      "name": "mj-enterprise-dna-ai",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
